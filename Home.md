@@ -6,7 +6,7 @@
 si il y a un soucis :
 dans le terminal, se loguer en root :
 modifier la configuration d'apt (gestionnaire des paquets debian).
-le serveur miroir local nommé 172.16.63.134 à priori n'est pas fonctionnel, on va donc le remplacer
+le serveur miroir local nommé 172.16.63.134 à priori n'est pas fonctionnel, on va donc le remplacer.
 #vi /etc/apt/sources.list
 remplacer "172.16.63.134/depot" par "http.debian.net"
 partout ou se trouve "172.16.63.134/depot"
@@ -28,6 +28,10 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDGAh7tIq7wMLlBor5BhpAJ3xbwX63mcDulxR03fufG
 
 
 #  obtenir une copie locale du projet
+## configurer git pour qu'il utilise notre identifiant github
+commandes: 
+git config --global user.email "votreAdresseDonneeAGithub@gmail.com"
+git config --global user.name "Leon Bloum"
 ## Manuellement
 On va avec un navigateur dans github on choisi le projet sur lequel on souhaite travailler.
 On récupère l'adresse ssh du projet sur lequel on souhaite travailler qui se trouve en bas à droite:
