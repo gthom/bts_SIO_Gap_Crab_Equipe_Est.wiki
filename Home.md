@@ -14,7 +14,7 @@ vous enregistrez et quitter
 vous refaites apt-get update en root
 et enfin apt-get install git
 
-##  génération de la clef ssh
+#  génération de la clef ssh
 dans un terminal en utilisateur normal
 générer la clef avec la commande suivante:
 $ssh-keygen -t rsa
@@ -27,4 +27,13 @@ par exemple:
 ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDGAh7tIq7wMLlBor5BhpAJ3xbwX63mcDulxR03fufGF1JWKIdpecwmBsl1PG4zi712+Wjs+DBazt8xH5Y+7u6w2E4nKGsCh2GINphHdNqlYeq76ceYq+5ee8jc8ZJxWdECkeZCLNCqVF1PZKL+50GsnnCO88zOA4hcU4aotcGkBurS+fmfDrXUcWcOGYUk7pj6UiNiCDtIJ4px2MPoohYAvQutnEQDVusm+hwVmdVyfP3W+dlvljawwaqMJ60ykCzR9I1GXYgEtrrZcJ6pZVGXupiEKhTc9n9PRtWw7AGno26KK/S3sMefa2kosJvrpI40ZbiANUuClWmoPSB+K0gk
 
 
-##  obtenir 
+#  obtenir une copie locale du projet
+## Manuellement
+On va avec un navigateur dans github on choisi le projet sur lequel on souhaite travailler.
+On récupère l'adresse ssh du projet sur lequel on souhaite travailler qui se trouve en bas à droite:
+dans l'input "SSH clone URL"
+c'est par exemple: git@github.com:gthom/bts_SIO_Gap_Crab_Equipe_Est.git et on la copie dans le presse papier.
+
+Depuis un terminal, on se place dans le dossier où l'on souhaite obtenir le projet
+puis on va cloner le projet en collant à la suite de la commande l'adresse du projet précédemment sélectionnée.
+$git clone git@github.com:gthom/bts_SIO_Gap_Crab_Equipe_Est.git
