@@ -41,3 +41,10 @@ c'est par exemple: git@github.com:gthom/bts_SIO_Gap_Crab_Equipe_Est.git et on la
 Depuis un terminal, on se place dans le dossier où l'on souhaite obtenir le projet
 puis on va cloner le projet en collant à la suite de la commande l'adresse du projet précédemment sélectionnée.
 $git clone git@github.com:gthom/bts_SIO_Gap_Crab_Equipe_Est.git
+##  Récupération du projet depuis QT Creator
+Elle se fait en créant un nouveau projet
+create project--> import project -->git repository clone
+on specifie l'adresse ssh du projet git dans clone Url
+la branche c'est master
+on décoche le "delete master branch"
+on choisi le repertoire ou on met la copie locale du projet dans checkOut path et on laisse vide le ckeckOut Directory pour récupérer le nom du projet comme répertoire.
