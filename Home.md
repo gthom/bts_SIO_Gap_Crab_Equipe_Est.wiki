@@ -48,3 +48,12 @@ on specifie l'adresse ssh du projet git dans clone Url
 la branche c'est master
 on décoche le "delete master branch"
 on choisi le repertoire ou on met la copie locale du projet dans checkOut path et on laisse vide le ckeckOut Directory pour récupérer le nom du projet comme répertoire.
+
+#Se connecter en SSH
+Nom de la base de données : dbBornesEst
+Nom d'utilisateur : userBornesEst
+Mot de passe : MH12Evc89
+Donc, avec n'importe quel utilisateur, exemple : $ ssh afontraille@wwwsio
+allez sur mysql, rappel des commandes : 
+$mysql -u userBornesEst -p
+(mettre le mot de passe)
